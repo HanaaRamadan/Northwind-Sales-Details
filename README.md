@@ -1,6 +1,6 @@
 # Northwind-Sales-Details
 
-Query: Detailed Sales Order Analysis
+Query: Order Analysis (NorthwindData)
 
 Description
 This query retrieves detailed sales order information for a specific customer, employee, date range, and product. It combines multiple tables (Orders, Customers, Employees, Territories, Shippers, Suppliers, Categories, and Products) to provide a full view of the order.
